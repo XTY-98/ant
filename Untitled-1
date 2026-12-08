@@ -1,4 +1,0 @@
-mkdir -p app/src/main/java/com/example/antivirus
-mkdir -p app/src/main/cpp
-mkdir -p app/src/main/res/xml
-mkdir -p .github/workflows
